@@ -1,0 +1,10 @@
+id: deeplearn
+name: "DeepLearn"
+type: "tool"
+entry: "main.py"
+description: "Standalone DeepLearn AI database builder"
+version: "0.1.0"
+gui:
+  module: gui.deeplearn_window
+  class: DeepLearnWindow
+
